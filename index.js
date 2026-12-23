@@ -1,7 +1,11 @@
-const name = "ポテパン太郎";
-const age = 28;
-let nextAge = age + 1;
+let s = "Hello";
+let n = 100;
+let b = true;
+let nul = null;
+let und;
 
-console.log(
-  "こんにちは、" + name + "です。今 " + age + " 歳で、次の誕生日で " + nextAge + " 歳になります。"
-);
+console.log(typeof s); // "string"
+console.log(typeof n); // "number"
+console.log(typeof b); // "boolean"
+console.log(typeof nul); // "object"（null は仕様上 object と表示される）
+console.log(typeof und); // "undefined"
