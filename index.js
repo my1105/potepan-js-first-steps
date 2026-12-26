@@ -1,11 +1,18 @@
-let score = 85;
+// ① 1 〜 10 を順に表示する
+for (let i = 1; i <= 10; i++) {
+  console.log(i);
+}
 
-if (score >= 90) {
-  console.log("Sランク");
-} else if (score >= 70) {
-  console.log("Aランク");
-} else if (score >= 50) {
-  console.log("Bランク");
-} else {
-  console.log("もう一度挑戦しましょう");
+// ② 1 〜 10 の合計を計算する
+let total = 0;
+for (let i = 1; i <= 10; i++) {
+  total += i;
+}
+console.log(total);
+
+// ③ 偶数だけ表示する
+for (let i = 1; i <= 10; i++) {
+  if (i % 2 === 0) {
+    console.log(i);
+  }
 }
